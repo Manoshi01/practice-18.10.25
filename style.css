@@ -1,0 +1,46 @@
+/* unvisited link */
+a:link {
+  color: red;
+}
+
+/* visited link */
+a:visited {
+  color: green;
+}
+
+/* mouse over link */
+a:hover {
+  color: hotpink;
+}
+
+/* selected link */
+a:active {
+  color: blue;
+}
+
+input:focus {
+  background-color: yellow;
+  width: 250px;
+  font-size: 30px;
+}
+
+.C1{
+    /* display: none; */
+    background-color: chartreuse;
+    padding: 20px;
+}
+
+/* .c1 p hovr:{
+    display: block;
+} */
+
+.d1{
+    display: flex;
+    gap: 5px;
+}
+.c2
+p::first-line {
+  color: red;
+  font-variant: small-caps;
+  font-size: 19px;  
+}
